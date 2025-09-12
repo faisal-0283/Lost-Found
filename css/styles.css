@@ -11,8 +11,27 @@ body {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+    background: linear-gradient(135deg,  #0b5ed7 ,#fff1cf);
+    position: relative;
+  
+   border-radius: 10px;
+   padding: 60px 0;
+   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+   overflow: hidden;
+
+    
 }
+
+
+
+
+/* Push main section slightly down */
+main.container {
+    margin-top: 150px; /* increase spacing as needed */
+}
+
+
+
 
 /* Card Styling */
 .card {
@@ -79,6 +98,72 @@ footer a:hover {
     color: #0d6efd;
 }
 
+
+body {
+  
+  background: linear-gradient(135deg,  #c9faff ,#fff1cf);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Important Notice container */
+.important-notice {
+  position: relative;
+  height: 200px; /* fixed height for scrolling effect */
+  overflow: hidden;
+}
+
+/* Ticker for scrolling up */
+#noticeTicker {
+  position: absolute;
+  bottom: -100%;
+  width: 100%;
+}
+
+#noticeTicker p {
+  margin: 0 0 1rem 0;
+  padding: 10px 15px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #000;
+  font-weight: 500;
+  animation: scrollUp 15s linear infinite;
+}
+
+/* Scroll-up animation */
+@keyframes scrollUp {
+  0% { transform: translateY(100%); }
+  100% { transform: translateY(-100%); }
+}
+
+/* Different background color classes */
+.notice-red { background-color: rgba(255, 99, 71, 0.85); }   /* tomato */
+.notice-green { background-color: rgba(75, 192, 192, 0.85); } /* teal */
+.notice-yellow { background-color: rgba(255, 206, 86, 0.85); } /* yellow */
+.notice-blue { background-color: rgba(54, 162, 235, 0.85); }  /* blue */
 
 
 
